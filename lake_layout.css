@@ -1,0 +1,115 @@
+﻿@charset "utf-8";
+
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   The Great Lakescape Lodge Layout Styles
+   Filename: lake_layout.css
+
+*/
+
+
+/* Structural Styles */
+
+/* 添加了flex布局 / New version adds flex layout */
+body {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0 auto;
+	width: 100%;
+	max-width: 1020px;
+	min-width: 640px;
+}
+
+body > header > img {
+	width: 100%;
+	display: block;
+	margin: 0;
+}
+
+/* 新列宽设置 / New version column widths */
+body > section#leftcol {
+	width: 70%;
+	float: left;
+	margin-left: 0;
+	margin-right: 0;
+	min-height: 1px;
+}
+
+body > section#rightcol {
+	width: 30%;
+	float: left;
+	margin-right: 0;
+	min-height: 1px;
+}
+
+/* 新版添加了宽度属性 / New version added width property */
+footer {
+	width: 100%;
+	clear: both;
+
+}
+
+address, article, aside, blockquote, body, cite, 
+div, dl, dt, dd, em, figcaption, figure, footer, 
+h1, h2, h3, h4, h5, h6, header, html, img, 
+li, main, nav, ol, p, section, span, ul {
+
+   -webkit-box-sizing: border-box;
+   -moz-box-sizing: border-box;
+   box-sizing: border-box;  
+}
+
+
+/* Header Navigation */
+
+
+header > nav {
+	display: table;
+	width: 100%;
+}
+/* 改为flex布局 / New version uses flex layout */
+header > nav > ul {
+  display: flex;
+  width: 100%; 
+  list-style-type: none;
+  padding: 0;
+  margin: 10px; /* 添加外边距 / Added margin */
+  gap: 90px;    /* 添加项目间距 / Added gap between items */
+  justify-content: center;/* 居中显示 / Center alignment */
+}
+
+header > nav > ul > li {
+	display: table-cell;
+	text-align: center;
+}
+
+header > nav a {
+	display: block;
+	width: 100%;
+}
+
+
+/* Section Layout*/
+
+
+section#leftcol aside {
+	width: 42%;
+	float: left;
+	margin-left: 3%;
+	margin-right: 2.5%;
+	margin-bottom: 20px;	
+
+}
+
+section#leftcol img {
+	width: 100%;
+	display: block;
+}
+ /* 添加了左边段落边距设置 / New version added paragraph margins */
+section#leftcol>p{
+		margin-left: 3%;
+		margin-right: 2%;
+}

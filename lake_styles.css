@@ -1,0 +1,165 @@
+﻿@charset "UTF-8";
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: 
+   Date:   
+   
+   Filename: lake_styles.css
+
+*/
+
+/* ========== new font 字体定义 ========== */
+@font-face {
+   font-family: "cac_champagne";
+   src: url('cac_champagne.woff')format('woff'),
+   url('cac_champagne.ttf')format('truetype');
+}
+
+@font-face {
+   font-family: "DobkinPlain";
+   src: url('DobkinPlain.woff')format('woff'),
+   url('DobkinPlain.ttf')format('truetype');
+}
+
+/* ========== global styles 全局样式 ========== */
+body{
+  border-left: 25px solid #CBCC8A; 
+  border-right: 25px solid #CBCC8A; 
+}
+#leftcol>h1,#rightcol h2{
+   font-family: "cac_champagne",serif;
+   font-weight: normal;
+}
+/* ========== header 页眉 ========== */
+header  {
+  color: rgba(255, 255, 255, 0.6); /* 半透明文字颜色 / Semi-transparent text color */
+  background-color:#784A78; 
+}
+header nav ul li a {
+  color:  rgba(255, 255, 255, 0.5);
+  text-decoration: none;  /* 去除下划线 / Remove underline */
+  transition: color 0.3s ease; 
+}
+header nav ul li a:hover {
+  color: #ff69b4; /* 悬停颜色 / Hover color */
+  text-decoration: underline;  /* 悬停下划线 / Hover underline */
+}
+
+/* ========== leftcol 左侧栏样式 ========== */
+#leftcol  {
+  color: white;
+  background-color: black; 
+}
+#leftcol h1{
+    font-size: 3em;
+    line-height: 0;
+}
+#leftcol >p{
+  font-size: 17px;
+  color: white;
+  background-color: black; 
+}
+/* 第一个侧边栏样式 / First aside styles */
+#leftcol aside:nth-of-type(1){
+  color:white;
+  background-color: #E3A28E;
+}
+/* 第二个侧边栏样式 / Second aside styles */
+#leftcol aside:nth-of-type(2){
+  color:white; 
+  background-color: #D1BB72;
+}
+#leftcol aside:nth-of-type(2) h2 {
+  font-weight: normal;
+}
+/* 侧边栏通用样式 / Common aside styles */
+#leftcol aside{
+   font-size: 0.84em;/* 字体大小 / Font size */
+}
+#leftcol aside h1 {
+  font-size: 1.5em;  
+  font-weight: normal;  
+  text-align: center;   /* 标题居中 / Center aligned */
+  line-height: 0;
+  padding-top: 2px;
+  padding-bottom:10px;
+  
+}
+#leftcol aside h2 {
+  font-size: 1.2em;  
+  margin-left: 10px; 
+}
+#leftcol aside p {
+  margin-left: 20px;
+  margin-right: 20px;
+  line-height: 1.2;/* 行高 / Line height */
+}
+#leftcol aside a{
+  color: #ffcae3;
+}
+#leftcol aside:nth-of-type(1) li{
+   line-height: 24px;/* 列表项行高 / List item line height */
+}
+/* 侧边栏列表样式 / Aside list styles */
+#leftcol aside ul{ 
+  list-style-type: circle;/* 圆形列表标记 / Circle list markers */
+}
+
+/* ========== rightcol 右侧栏样式 ========== */
+#rightcol{
+  background-color: #582D5A;
+}
+#rightcol h2{
+  color:white; 
+  padding-left: 20px; 
+  font-size: 1.8em;
+}
+#rightcol ul{
+ list-style-type: none;
+}
+#rightcol nav ul {
+  line-height: 1.2; 
+  font-size: 0.8em; 
+}
+#rightcol nav ul li a {
+  color: rgba(255, 255, 255, 0.5);/* 半透明链接颜色 / Semi-transparent link */
+  text-decoration: none;/* 无下划线 / No underline */
+  transition: all 0.3s ease;/* 过渡效果 / Transition effect */
+}
+#rightcol nav ul li a:hover {
+  color: #0066cc;/* 悬停颜色 / Hover color */
+  text-decoration: underline; /* 悬停下划线 / Hover underline */
+}
+/* 引用块样式 / Blockquote styles */
+#rightcol blockquote{
+  margin-top: 60px; 
+  color:#D08EE2; 
+  quotes: "“" "”";
+}
+blockquote::before,
+blockquote::after {
+  font-size: 1.5em;
+  color:#D08EE2
+}
+blockquote::before {
+  content: open-quote;
+  margin-right: 0.2em;
+}
+blockquote::after {
+  content: close-quote;
+  margin-left: 0.2em;
+}
+
+/* ========== footer 页脚样式 ========== */
+footer{
+  font-size: 0.8em;
+  color:white;
+  background-color: #4D464E;
+  text-align: center;
+}
+
+
